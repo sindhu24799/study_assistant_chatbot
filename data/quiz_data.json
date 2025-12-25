@@ -1,0 +1,20 @@
+{
+  "python": [
+    {
+      "question": "Which type of language is Python?",
+      "answer": "interpreted"
+    }
+  ],
+  "java": [
+    {
+      "question": "What does WORA stand for?",
+      "answer": "write once run anywhere"
+    }
+  ],
+  "nodejs": [
+    {
+      "question": "Node.js uses which engine?",
+      "answer": "v8"
+    }
+  ]
+}

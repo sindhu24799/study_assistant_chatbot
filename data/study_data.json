@@ -1,0 +1,50 @@
+{
+  "python": {
+    "definition": "Python is a high-level, interpreted, object-oriented programming language.",
+    "features": [
+      "Easy to learn",
+      "Interpreted",
+      "Platform independent",
+      "Large library support"
+    ],
+    "uses": [
+      "Web development",
+      "Data Science",
+      "Machine Learning",
+      "Automation"
+    ],
+    "example": "print('Hello World')"
+  },
+
+  "java": {
+    "definition": "Java is a class-based, object-oriented programming language following WORA.",
+    "features": [
+      "Object-oriented",
+      "Platform independent",
+      "Secure",
+      "Multithreaded"
+    ],
+    "uses": [
+      "Enterprise applications",
+      "Android development",
+      "Web applications"
+    ],
+    "example": "System.out.println(\"Hello World\");"
+  },
+
+  "nodejs": {
+    "definition": "Node.js is a JavaScript runtime built on Chrome V8 engine.",
+    "features": [
+      "Asynchronous",
+      "Event-driven",
+      "Single-threaded",
+      "Fast execution"
+    ],
+    "uses": [
+      "Backend development",
+      "APIs",
+      "Real-time applications"
+    ],
+    "example": "console.log('Hello World');"
+  }
+}
